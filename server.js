@@ -13,7 +13,7 @@ const PORT = process.env.PORT || 3000
 const API_KEY = process.env.ANTHROPIC_API_KEY || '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'
 
 // ─── HEALTH CHECK ───────────────────────────────────────────────
-app.get('/', (req, res) => res.json({ status: 'Consulting OS Backend running', version: '1.0' }))
+app.get('/', (req, res) => res.json({ status: 'Consulting OS Backend running', version: '1.0', apiKeySet: !!API_KEY }))
 
 // ─── CHAT ENDPOINT ──────────────────────────────────────────────
 app.post('/api/chat', async (req, res) => {
